@@ -17,6 +17,6 @@
 ![ER Diagram](https://i.ibb.co/zbRX6GG/Screen-Shot-2021-11-14-at-14-42-50.png)
 
 # Mockup
-![mockup](https://www.figma.com/file/GpGvsIiWxo1BMUZ2smz03L/CS301-project-mockup?node-id=0%3A1)
+* Link: https://www.figma.com/file/GpGvsIiWxo1BMUZ2smz03L/CS301-project-mockup?node-id=0%3A1
 
 
