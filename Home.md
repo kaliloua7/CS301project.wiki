@@ -10,7 +10,7 @@
 
 **Overall database Structure**
 
-(https://ibb.co/92TbZss)
+![Overall](https://ibb.co/92TbZss)
 
 ![Overall database structure of WhitBoard](https://i.ibb.co/pwZS7TT/quizzo.png)
 
