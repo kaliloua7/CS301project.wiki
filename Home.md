@@ -9,4 +9,5 @@
 * Comment
 
 **Overall database Structure**
+![Overall database structure of Quizzo app](https://ibb.co/92TbZss)
 
