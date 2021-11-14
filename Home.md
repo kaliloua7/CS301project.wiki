@@ -9,5 +9,8 @@
 * Comment
 
 **Overall database Structure**
-![Overall database structure of Quizzo app](https://ibb.co/92TbZss)
+
+(https://ibb.co/92TbZss)
+
+![Overall database structure of WhitBoard](https://ibb.co/nQpZJD3)
 
