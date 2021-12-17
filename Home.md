@@ -18,7 +18,7 @@
 
 **Overall updated database Structure**
 
-![ER Diagram](https://ibb.co/3SJV4yH)
+![ER Diagram](https://i.ibb.co/P1SJFZ8/Screen-Shot-2021-12-17-at-08-02-59.png)
 
 # Mockup
 * Link: https://www.figma.com/file/GpGvsIiWxo1BMUZ2smz03L/CS301-project-mockup?node-id=0%3A1
